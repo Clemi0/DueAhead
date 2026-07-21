@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: dueahead
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    autoDeployTrigger: commit
+    envVars:
+      - key: DUEAHEAD_ALLOWED_ORIGINS
+        value: ""

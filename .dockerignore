@@ -1,0 +1,13 @@
+.git
+.gitignore
+backend/.venv
+backend/.pytest_cache
+backend/.coverage
+backend/src/**/*.egg-info
+frontend/node_modules
+frontend/.next
+frontend/out
+frontend/test-results
+frontend/playwright-report
+**/__pycache__
+**/.DS_Store
