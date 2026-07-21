@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.hypothesis/
+.venv/
+*.egg-info/
+
+# Next.js
+node_modules/
+.next/
+out/
+playwright-report/
+test-results/
+
+# Environment and editor files
+.env
+.env.local
+.DS_Store
+*.log
